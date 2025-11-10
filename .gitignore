@@ -1,0 +1,85 @@
+# ===============================
+# 🔹 ENVIRONNEMENTS VIRTUELS
+# ===============================
+env/
+venv/
+ENV/
+.myenv/
+myenv/
+.env
+.env.*
+
+# ===============================
+# 🔹 FICHIERS ET DOSSIERS SENSIBLES
+# ===============================
+emailConfig.py
+*.key
+*.pem
+*.crt
+*.json
+
+# ===============================
+# 🔹 FICHIERS / DONNÉES SPÉCIFIQUES AU PROJET
+# ===============================
+yolov5s.pt
+frames_with_detection/
+*.mp4
+*.avi
+*.mov
+
+# ===============================
+# 🔹 PYTHON / FASTAPI
+# ===============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+*.log
+*.pot
+*.mo
+*.pid
+
+# ===============================
+# 🔹 LOGS ET TEMPORAIRES
+# ===============================
+logs/
+*.log
+*.out
+*.err
+*.tmp
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ===============================
+# 🔹 NODE / FRONTEND BUILD
+# ===============================
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# ===============================
+# 🔹 ÉDITEURS / OS / DÉVELOPPEMENT
+# ===============================
+.vscode/
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+__MACOSX/
+
+# ===============================
+# 🔹 AUTRES
+# ===============================
+*.bak
+*.old

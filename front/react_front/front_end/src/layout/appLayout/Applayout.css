@@ -1,0 +1,26 @@
+.app-layout {
+    display: flex;
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    overflow-x: hidden; /* Prevent horizontal scrolling */
+    flex-direction: column;
+
+}
+
+
+
+
+.main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 0; /* This prevents flex items from overflowing */
+    transition: margin-left 0.3s ease-in-out; /* Smooth transition for margin change */
+}
+
+.page-content {
+    flex: 1;
+    padding: 2rem;
+    overflow: auto; /* Adds scroll if content is too long */
+    width: 100%; /* Ensure it takes full available width */
+}

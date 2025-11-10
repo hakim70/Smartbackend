@@ -1,0 +1,187 @@
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f5f7;
+}
+
+/* App Layout */
+.app-layout {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+
+
+
+.watch-room {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow-y: auto;
+    background-color: #f4f5f7;
+}
+
+.watch-room-title {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.video-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+    gap: 20px;
+    width: 100%;
+    max-width: 1400px;
+}
+
+/* Camera Card Styling */
+.camera-card {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    position: relative; /* Ensure proper stacking context */
+}
+
+.camera-card:hover {
+    transform: scale(1.05);
+}
+
+.camera-image {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.camera-info {
+    padding: 15px;
+    text-align: center;
+}
+
+.camera-info h3 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.camera-info p {
+    margin: 5px 0;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+/* Fullscreen Styles */
+.camera-card:-webkit-full-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.camera-card:-webkit-full-screen .camera-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Stretch to fill the screen */
+}
+
+.camera-card:-moz-full-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.camera-card:-moz-full-screen .camera-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Stretch to fill the screen */
+}
+
+.camera-card:fullscreen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.camera-card:fullscreen .camera-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Stretch to fill the screen */
+}
+
+/* Fullscreen Controls */
+.fullscreen-controls {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+    z-index: 1001; /* Ensure controls are above the video */
+}
+
+.fullscreen-controls button {
+    padding: 10px 20px;
+    font-size: 16px;
+    color: white;
+    background-color: #104c40;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.fullscreen-controls button:hover {
+    background-color: #104c40;
+}
+
+.fullscreen-controls button:active {
+    background-color: #104c40;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .sidebar {
+        display: none;
+    }
+
+    .watch-room {
+        margin-left: 0;
+    }
+
+    .video-container {
+        grid-template-columns: 1fr;
+    }
+}

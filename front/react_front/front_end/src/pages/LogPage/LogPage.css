@@ -1,0 +1,122 @@
+#log-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #333;
+    padding: 0 20px;
+}
+#log-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+#log-header h1 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #2c3e50;
+    margin: 0;
+}
+#log-controls {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+#log-filter {
+    padding: 10px 15px;
+    border: 1px solid #104c40;
+    border-radius: 4px;
+    font-size: 14px;
+    width: 250px;
+    transition: border-color 0.3s;
+    color: #104c40;
+}
+#log-filter:focus {
+    border-color: #104c40;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+}
+#log-count {
+    font-size: 14px;
+    color: #104c40;
+}
+#log-loading, #log-error {
+    padding: 40px;
+    text-align: center;
+    font-size: 16px;
+    border-radius: 6px;
+    background-color: #f8f9fa;
+}
+#log-error {
+    color: #e74c3c;
+    border: 1px solid #f8d7da;
+    background-color: #fff5f5;
+}
+#log-table-container {
+    overflow-x: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+#log-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    background-color: white;
+}
+#log-table thead th {
+    position: sticky;
+    top: 0;
+    color: #104c40;
+    background-color: #f8f9fa;
+    padding: 15px;
+    font-weight: 600;
+    border-bottom: 2px solid #e9ecef;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    user-select: none;
+}
+#log-table thead th:hover {
+    background-color: #e9ecef;
+}
+#log-table tbody tr {
+    border-bottom: 1px solid #edf2f7;
+    transition: background-color 0.2s;
+}
+#log-table tbody tr:hover {
+    background-color: #f8f9fa;
+}
+#log-table tbody td {
+    padding: 12px 15px;
+    vertical-align: middle;
+}
+.action-badge {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+.action-badge.create, .action-badge.add {
+    background-color: #e3f2fd;
+    color: #1976d2;
+}
+.action-badge.update, .action-badge.modify {
+    background-color: #fff8e1;
+    color: #ff8f00;
+}
+.action-badge.delete, .action-badge.remove {
+    background-color: #ffebee;
+    color: #c62828;
+}
+.action-badge.view, .action-badge.read {
+    background-color: #e8f5e9;
+    color: #388e3c;
+}
+#no-logs-message {
+    text-align: center;
+    padding: 40px 0;
+    color: #104c40;
+    font-style: italic;
+}

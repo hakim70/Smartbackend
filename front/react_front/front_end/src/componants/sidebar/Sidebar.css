@@ -1,0 +1,86 @@
+/* Default styles for the sidebar */
+
+
+.sidebar {
+  width: 250px;
+  background-color: white;
+  color: white;
+  height: 100%;
+  padding: 1rem;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 10;
+  transition: transform 0.3s ease-in-out;
+}
+
+
+.sidebar.hidden {
+  transform: translateX(-100%);
+}
+
+/* Styles for the toggle button */
+.toggle-sidebar-btn {
+  position: absolute;
+  top: 10px;
+  right: -20px; /* Position it outside the sidebar */
+  background-color: #ffffff; /* White background */
+  color: rgb(75, 85, 99); /* Gray color for the arrow */
+  border: 1px solid rgb(229, 231, 235); /* Light gray border */
+  width: 40px; /* Circular button size */
+  height: 40px;
+  border-radius: 50%; /* Make it circular */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+  transition: all 0.3s; /* Smooth hover effect */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+.toggle-sidebar-btn:hover {
+  background-color: rgb(243, 244, 246); /* Light gray on hover */
+  color: rgb(17, 24, 39); /* Dark gray for the arrow */
+  border-color: rgb(17, 24, 39); /* Dark gray border */
+}
+
+/* Additional styles for the sidebar header and nav menu */
+.sidebar-header {
+  width:100% ;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid rgb(229, 231, 235);
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: rgb(17, 24, 39); /* dark gray */
+}
+
+.nav-menu {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  color: rgb(75, 85, 99); /* text-gray-600 */
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+.nav-link:hover {
+  background-color: rgb(243, 244, 246); /* hover:bg-gray-100 */
+  color: rgb(17, 24, 39); /* text-gray-900 */
+}
+
+.nav-link.active {
+  background-color: rgb(243, 238, 255); /* light purple */
+  color: #104c40;
+  font-weight: 600;
+}

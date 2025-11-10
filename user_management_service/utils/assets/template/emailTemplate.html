@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+        .email-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            text-align: center; /* Center all text inside the container */
+        }
+        .header {
+            font-size: 24px;
+            color: #333333;
+            margin-bottom: 20px;
+        }
+        .content {
+            font-size: 16px;
+            color: #555555;
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+        .footer {
+            margin-top: 20px;
+            font-size: 12px;
+            color: #999999;
+        }
+        .email-image {
+            display: block;
+            margin: 0 auto 20px auto; /* Center image with margin */
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="email-container">
+      
+        <img src="cid:{{ logo_cid }}" alt="Email Header Image" class="email-image">
+
+        
+        <div class="header">{{ subject }}</div>
+        
+        <div class="content">{{ content }}</div>
+   
+        <div class="footer">This email was sent from {{ sender }}.</div>
+    </div>
+</body>
+</html>
